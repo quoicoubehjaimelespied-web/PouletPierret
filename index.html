@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PouletPierret – Rôtisserie Artisanale</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ HEADER ═══════════════ -->
+  <header id="main-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🍗</span>
+        <div>
+          <span class="logo-name">PouletPierret</span>
+          <span class="logo-sub">Rôtisserie Artisanale</span>
+        </div>
+      </div>
+      <nav>
+        <ul id="nav-tabs">
+          <li><a href="#" class="nav-link active" data-tab="accueil">Accueil</a></li>
+          <li><a href="#" class="nav-link" data-tab="qui-suis-je">Qui suis-je ?</a></li>
+          <li><a href="#" class="nav-link" data-tab="menu">Notre Menu</a></li>
+          <li><a href="#" class="nav-link" data-tab="emplacements">Emplacements</a></li>
+          <li><a href="#" class="nav-link" data-tab="avis">Avis</a></li>
+          <li><a href="#" class="nav-link" data-tab="commander"><i class="fa fa-shopping-cart"></i> Commander</a></li>
+        </ul>
+        <button id="burger" aria-label="Menu"><i class="fa fa-bars"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════ MAIN CONTENT ═══════════════ -->
+  <main>
+
+    <!-- ─── ACCUEIL ─── -->
+    <section id="tab-accueil" class="tab-content active">
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+          <h1>Le Goût Authentique<br/>du Poulet Rôti</h1>
+          <p>Des volailles fermières, rôties à la broche selon la tradition, livrées près de chez vous.</p>
+          <div class="hero-btns">
+            <button class="btn-primary" onclick="switchTab('commander')">Commander maintenant</button>
+            <button class="btn-outline" onclick="switchTab('menu')">Voir le menu</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Qualité produits -->
+      <div class="section-wrap">
+        <h2 class="section-title">Notre Engagement Qualité</h2>
+        <p class="section-sub">Chez PouletPierret, chaque détail compte pour vous offrir le meilleur.</p>
+        <div class="quality-grid">
+          <div class="quality-card">
+            <div class="quality-icon">🐔</div>
+            <h3>Volailles Fermières</h3>
+            <p>Nos poulets proviennent exclusivement de fermes locales labellisées. Élevés en plein air, nourris aux céréales, ils garantissent une viande ferme, savoureuse et sans hormones de croissance.</p>
+          </div>
+          <div class="quality-card">
+            <div class="quality-icon">🔥</div>
+            <h3>Cuisson à la Broche</h3>
+            <p>La broche lente – minimum 1h30 de rotation – laisse la graisse s'écouler naturellement, donnant une peau croustillante et dorée à souhait, tout en préservant le jus et les arômes.</p>
+          </div>
+          <div class="quality-card">
+            <div class="quality-icon">🌿</div>
+            <h3>Marinades Maison</h3>
+            <p>Herbes de Provence, ail frais, citron, paprika doux… Nos marinades sont préparées le matin même, sans conservateurs ni exhausteurs de goût industriels.</p>
+          </div>
+          <div class="quality-card">
+            <div class="quality-icon">🥔</div>
+            <h3>Pommes de Terre Fraîches</h3>
+            <p>Nos pommes de terre sont cuites directement sous la broche, baignant dans le jus de cuisson. Fondantes à l'intérieur, dorées à l'extérieur – un accompagnement inégalable.</p>
+          </div>
+          <div class="quality-card">
+            <div class="quality-icon">📍</div>
+            <h3>Circuit Court</h3>
+            <p>Fournisseurs à moins de 80 km : volailles, légumes, produits laitiers. Moins de transport, plus de fraîcheur, et un soutien direct aux producteurs de notre région.</p>
+          </div>
+          <div class="quality-card">
+            <div class="quality-icon">👨‍🍳</div>
+            <h3>Savoir-Faire Artisanal</h3>
+            <p>Pierret est rôtisseur depuis plus de 15 ans. Chaque poulet est surveillé à la main, assaisonné avec soin. Ici, pas de machine automatisée – juste de la passion et du métier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── QUI SUIS-JE ─── -->
+    <section id="tab-qui-suis-je" class="tab-content">
+      <div class="section-wrap narrow">
+        <div class="about-hero">
+          <div class="about-avatar">🧑‍🍳</div>
+          <div class="about-intro">
+            <h2>Bonjour, je suis Pierret !</h2>
+            <p class="about-tagline">Rôtisseur ambulant passionné, au service de votre quartier depuis 2009.</p>
+          </div>
+        </div>
+        <div class="about-body">
+          <p>Tout a commencé dans la cuisine de ma grand-mère, où le parfum du poulet rôti le dimanche matin était une promesse de bonheur. J'ai grandi avec cette conviction : un bon repas, c'est d'abord de bons produits, bien travaillés, servis avec le sourire.</p>
+          <p>Après une formation de cuisinier et plusieurs années en restauration traditionnelle, j'ai décidé de me lancer à mon compte avec un seul produit – le <strong>poulet rôti</strong> – mais porté à son niveau d'excellence.</p>
+          <p>Ma rôtisserie ambulante sillonne la région depuis 15 ans. Je m'installe sur les marchés, devant les commerces et dans les quartiers résidentiels pour apporter du fait-maison jusque devant votre porte.</p>
+
+          <div class="about-values">
+            <div class="value-item"><i class="fa fa-heart"></i><span>Passion du métier</span></div>
+            <div class="value-item"><i class="fa fa-leaf"></i><span>Produits locaux</span></div>
+            <div class="value-item"><i class="fa fa-handshake"></i><span>Relation de confiance</span></div>
+            <div class="value-item"><i class="fa fa-award"></i><span>15 ans d'expérience</span></div>
+          </div>
+
+          <blockquote class="about-quote">
+            "Un poulet rôti, c'est simple. Mais le faire avec amour, ça change tout."
+            <cite>— Pierret</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── MENU ─── -->
+    <section id="tab-menu" class="tab-content">
+      <div class="section-wrap">
+        <h2 class="section-title">Notre Carte</h2>
+        <p class="section-sub">Des produits simples, cuisinés avec soin. Prix affichés à la pièce ou à la portion.</p>
+
+        <div class="menu-categories">
+          <button class="menu-cat-btn active" data-cat="all">Tout</button>
+          <button class="menu-cat-btn" data-cat="volailles">Volailles</button>
+          <button class="menu-cat-btn" data-cat="accompagnements">Accompagnements</button>
+          <button class="menu-cat-btn" data-cat="formules">Formules</button>
+          <button class="menu-cat-btn" data-cat="sauces">Sauces</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Volailles -->
+          <div class="menu-card" data-cat="volailles">
+            <div class="menu-emoji">🍗</div>
+            <div class="menu-info">
+              <h3>Poulet Entier</h3>
+              <p>Poulet fermier rôti à la broche, marinade herbes & ail. Environ 1,4 kg. Servi avec jus de cuisson.</p>
+              <div class="menu-badges"><span class="badge green">Fermier</span><span class="badge orange">Broche</span></div>
+            </div>
+            <div class="menu-price">14,90 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="volailles">
+            <div class="menu-emoji">🍖</div>
+            <div class="menu-info">
+              <h3>Demi-Poulet</h3>
+              <p>La moitié d'un poulet entier – idéal pour un repas individuel généreux. Jus inclus.</p>
+              <div class="menu-badges"><span class="badge green">Fermier</span></div>
+            </div>
+            <div class="menu-price">8,50 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="volailles">
+            <div class="menu-emoji">🦴</div>
+            <div class="menu-info">
+              <h3>Cuisse de Poulet</h3>
+              <p>Cuisse rôtie, peau croustillante, chair fondante. Parfaite pour les enfants.</p>
+              <div class="menu-badges"><span class="badge green">Fermier</span></div>
+            </div>
+            <div class="menu-price">4,50 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="volailles">
+            <div class="menu-emoji">🍗</div>
+            <div class="menu-info">
+              <h3>Poulet Entier Citron-Romarin</h3>
+              <p>Marinade spéciale citron confit, romarin frais et huile d'olive. Un classique provençal.</p>
+              <div class="menu-badges"><span class="badge green">Fermier</span><span class="badge blue">Spécialité</span></div>
+            </div>
+            <div class="menu-price">16,90 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="volailles">
+            <div class="menu-emoji">🌶️</div>
+            <div class="menu-info">
+              <h3>Poulet Entier Épicé</h3>
+              <p>Marinade paprika fumé, piment doux, cumin et coriandre. Pour les amateurs de saveurs relevées.</p>
+              <div class="menu-badges"><span class="badge green">Fermier</span><span class="badge red">Épicé</span></div>
+            </div>
+            <div class="menu-price">16,90 €</div>
+          </div>
+
+          <!-- Accompagnements -->
+          <div class="menu-card" data-cat="accompagnements">
+            <div class="menu-emoji">🥔</div>
+            <div class="menu-info">
+              <h3>Pommes de Terre Rôties</h3>
+              <p>Cuites sous la broche dans le jus de poulet. Portion individuelle (environ 300 g).</p>
+              <div class="menu-badges"><span class="badge yellow">Accompagnement</span></div>
+            </div>
+            <div class="menu-price">3,50 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="accompagnements">
+            <div class="menu-emoji">🥗</div>
+            <div class="menu-info">
+              <h3>Salade Verte Maison</h3>
+              <p>Mélange de jeunes pousses, vinaigrette maison à la moutarde à l'ancienne.</p>
+              <div class="menu-badges"><span class="badge yellow">Accompagnement</span></div>
+            </div>
+            <div class="menu-price">2,50 €</div>
+          </div>
+
+          <!-- Formules -->
+          <div class="menu-card featured" data-cat="formules">
+            <div class="menu-emoji">🍽️</div>
+            <div class="menu-info">
+              <h3>Formule Solo</h3>
+              <p>1 demi-poulet + pommes de terre rôties + sauce au choix. Le repas complet pour une personne.</p>
+              <div class="menu-badges"><span class="badge purple">Formule</span><span class="badge green">Économique</span></div>
+            </div>
+            <div class="menu-price">12,00 €</div>
+          </div>
+
+          <div class="menu-card featured" data-cat="formules">
+            <div class="menu-emoji">👨‍👩‍👧</div>
+            <div class="menu-info">
+              <h3>Formule Famille (4 pers.)</h3>
+              <p>2 poulets entiers + 4 portions de pommes de terre + 2 sauces au choix + 1 salade.</p>
+              <div class="menu-badges"><span class="badge purple">Formule</span><span class="badge green">Meilleure vente</span></div>
+            </div>
+            <div class="menu-price">52,00 €</div>
+          </div>
+
+          <div class="menu-card featured" data-cat="formules">
+            <div class="menu-emoji">🎉</div>
+            <div class="menu-info">
+              <h3>Formule Groupe (10 pers.)</h3>
+              <p>5 poulets entiers + 10 portions de pommes de terre + sauces + salades. Idéal BBQ / fêtes.</p>
+              <div class="menu-badges"><span class="badge purple">Formule</span></div>
+            </div>
+            <div class="menu-price">120,00 €</div>
+          </div>
+
+          <!-- Sauces -->
+          <div class="menu-card" data-cat="sauces">
+            <div class="menu-emoji">🥣</div>
+            <div class="menu-info">
+              <h3>Sauce Jus de Rôti</h3>
+              <p>Le jus de cuisson naturel de la broche, déglacé au vin blanc. Le classique indémodable.</p>
+              <div class="menu-badges"><span class="badge yellow">Sauce</span></div>
+            </div>
+            <div class="menu-price">1,00 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="sauces">
+            <div class="menu-emoji">🧄</div>
+            <div class="menu-info">
+              <h3>Aïoli Maison</h3>
+              <p>Mayonnaise à l'ail frais, préparée le jour même sans conservateurs.</p>
+              <div class="menu-badges"><span class="badge yellow">Sauce</span></div>
+            </div>
+            <div class="menu-price">1,50 €</div>
+          </div>
+
+          <div class="menu-card" data-cat="sauces">
+            <div class="menu-emoji">🌶️</div>
+            <div class="menu-info">
+              <h3>Sauce Harissa Maison</h3>
+              <p>Harissa artisanale légèrement relevée, préparée à partir de piments séchés et épices.</p>
+              <div class="menu-badges"><span class="badge yellow">Sauce</span><span class="badge red">Pimenté</span></div>
+            </div>
+            <div class="menu-price">1,50 €</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── EMPLACEMENTS ─── -->
+    <section id="tab-emplacements" class="tab-content">
+      <div class="section-wrap">
+        <h2 class="section-title">Où me Trouver ?</h2>
+        <p class="section-sub">Ma rôtisserie se déplace chaque jour. Retrouvez-moi selon le programme hebdomadaire.</p>
+
+        <div class="week-nav">
+          <button id="prev-day" class="day-nav-btn"><i class="fa fa-chevron-left"></i></button>
+          <div id="day-tabs" class="day-tabs">
+            <button class="day-tab" data-day="1">Lun</button>
+            <button class="day-tab" data-day="2">Mar</button>
+            <button class="day-tab" data-day="3">Mer</button>
+            <button class="day-tab" data-day="4">Jeu</button>
+            <button class="day-tab" data-day="5">Ven</button>
+            <button class="day-tab" data-day="6">Sam</button>
+            <button class="day-tab" data-day="0">Dim</button>
+          </div>
+          <button id="next-day" class="day-nav-btn"><i class="fa fa-chevron-right"></i></button>
+        </div>
+
+        <div id="locations-display" class="locations-display">
+          <!-- Rempli par JS -->
+        </div>
+
+        <div class="locations-note">
+          <i class="fa fa-info-circle"></i>
+          <span>Les horaires peuvent varier selon la météo ou les événements. Suivez-nous sur les réseaux sociaux pour les mises à jour de dernière minute.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── AVIS ─── -->
+    <section id="tab-avis" class="tab-content">
+      <div class="section-wrap narrow">
+        <h2 class="section-title">Vos Avis</h2>
+        <p class="section-sub">Votre retour nous est précieux et aide d'autres clients à nous découvrir.</p>
+
+        <!-- Résumé des notes -->
+        <div class="rating-summary" id="rating-summary">
+          <div class="rating-big">
+            <span id="avg-rating">4.8</span>
+            <div class="stars-display" id="avg-stars"></div>
+            <span id="review-count">12 avis</span>
+          </div>
+          <div class="rating-bars" id="rating-bars"></div>
+        </div>
+
+        <!-- Formulaire d'avis -->
+        <div class="review-form-wrap">
+          <h3>Laisser un avis</h3>
+          <form id="review-form">
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label>Votre prénom *</label>
+                <input type="text" id="rev-name" placeholder="Ex: Marie" required />
+              </div>
+              <div class="form-group">
+                <label>Date de votre visite</label>
+                <input type="date" id="rev-date" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Note *</label>
+              <div class="star-picker" id="star-picker">
+                <span class="star-pick" data-val="1">★</span>
+                <span class="star-pick" data-val="2">★</span>
+                <span class="star-pick" data-val="3">★</span>
+                <span class="star-pick" data-val="4">★</span>
+                <span class="star-pick" data-val="5">★</span>
+              </div>
+              <input type="hidden" id="rev-rating" value="0" />
+            </div>
+            <div class="form-group">
+              <label>Votre commentaire *</label>
+              <textarea id="rev-comment" rows="4" placeholder="Partagez votre expérience..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Publier mon avis</button>
+          </form>
+        </div>
+
+        <!-- Liste des avis -->
+        <div id="reviews-list" class="reviews-list"></div>
+      </div>
+    </section>
+
+    <!-- ─── COMMANDER ─── -->
+    <section id="tab-commander" class="tab-content">
+      <div class="section-wrap narrow">
+        <h2 class="section-title">Commander en Ligne</h2>
+        <p class="section-sub">Réservez votre commande à l'avance. Un acompte de 50 % est demandé à la réservation, le solde est réglé à la livraison.</p>
+
+        <!-- Étapes -->
+        <div class="order-steps" id="order-steps">
+          <div class="step active" data-step="1"><span class="step-num">1</span><span>Produits</span></div>
+          <div class="step" data-step="2"><span class="step-num">2</span><span>Livraison</span></div>
+          <div class="step" data-step="3"><span class="step-num">3</span><span>Paiement</span></div>
+          <div class="step" data-step="4"><span class="step-num">4</span><span>Confirmation</span></div>
+        </div>
+
+        <!-- Étape 1 : sélection produits -->
+        <div id="order-step-1" class="order-panel">
+          <h3>Sélectionnez vos produits</h3>
+          <div class="order-items" id="order-items-list">
+            <!-- Rempli par JS -->
+          </div>
+          <div class="order-recap" id="order-recap">
+            <h4>Récapitulatif</h4>
+            <div id="recap-lines"></div>
+            <div class="recap-total">
+              <span>Total commande :</span><strong id="recap-total">0,00 €</strong>
+            </div>
+            <div class="recap-deposit">
+              <span>Acompte à payer maintenant (50 %) :</span><strong id="recap-deposit">0,00 €</strong>
+            </div>
+          </div>
+          <button class="btn-primary" id="step1-next" onclick="orderNextStep(2)">Continuer <i class="fa fa-arrow-right"></i></button>
+        </div>
+
+        <!-- Étape 2 : livraison -->
+        <div id="order-step-2" class="order-panel hidden">
+          <h3>Informations de livraison / retrait</h3>
+          <form id="delivery-form">
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label>Prénom *</label>
+                <input type="text" id="del-firstname" required />
+              </div>
+              <div class="form-group">
+                <label>Nom *</label>
+                <input type="text" id="del-lastname" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" id="del-email" required />
+            </div>
+            <div class="form-group">
+              <label>Téléphone *</label>
+              <input type="tel" id="del-phone" required placeholder="06 xx xx xx xx" />
+            </div>
+
+            <div class="form-group">
+              <label>Mode de retrait *</label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="pickup-mode" value="location" checked /> Retrait sur emplacement habituel
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="pickup-mode" value="address" /> Livraison à domicile (+2 €)
+                </label>
+              </div>
+            </div>
+
+            <div id="address-fields" class="hidden">
+              <div class="form-group">
+                <label>Adresse</label>
+                <input type="text" id="del-address" placeholder="Numéro et rue" />
+              </div>
+              <div class="form-row two-col">
+                <div class="form-group">
+                  <label>Code postal</label>
+                  <input type="text" id="del-zip" />
+                </div>
+                <div class="form-group">
+                  <label>Ville</label>
+                  <input type="text" id="del-city" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label>Date souhaitée *</label>
+                <input type="date" id="del-date" required />
+              </div>
+              <div class="form-group">
+                <label>Créneau horaire *</label>
+                <select id="del-time" required>
+                  <option value="">-- Choisir --</option>
+                  <option value="11:30">11h30</option>
+                  <option value="12:00">12h00</option>
+                  <option value="12:30">12h30</option>
+                  <option value="13:00">13h00</option>
+                  <option value="18:00">18h00</option>
+                  <option value="18:30">18h30</option>
+                  <option value="19:00">19h00</option>
+                  <option value="19:30">19h30</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Notes / allergies</label>
+              <textarea id="del-notes" rows="2" placeholder="Ex: sans sel, allergie ail..."></textarea>
+            </div>
+          </form>
+          <div class="step-nav">
+            <button class="btn-outline" onclick="orderNextStep(1)"><i class="fa fa-arrow-left"></i> Retour</button>
+            <button class="btn-primary" onclick="orderNextStep(3)">Continuer <i class="fa fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Étape 3 : paiement -->
+        <div id="order-step-3" class="order-panel hidden">
+          <h3>Paiement de l'acompte (50 %)</h3>
+
+          <div class="payment-info-box">
+            <i class="fa fa-shield-alt"></i>
+            <div>
+              <strong>Paiement sécurisé</strong>
+              <p>Seul l'acompte de 50 % vous est débité maintenant. Le solde est réglé à la remise de votre commande.</p>
+            </div>
+          </div>
+
+          <div class="order-final-recap" id="order-final-recap"></div>
+
+          <div class="payment-form">
+            <h4><i class="fa fa-credit-card"></i> Carte bancaire</h4>
+            <div class="card-logos">
+              <span class="card-logo">VISA</span>
+              <span class="card-logo">MC</span>
+              <span class="card-logo">CB</span>
+            </div>
+            <div class="form-group">
+              <label>Nom sur la carte *</label>
+              <input type="text" id="card-name" placeholder="DUPONT Jean" required />
+            </div>
+            <div class="form-group">
+              <label>Numéro de carte *</label>
+              <div class="card-input-wrap">
+                <i class="fa fa-credit-card card-icon"></i>
+                <input type="text" id="card-number" maxlength="19" placeholder="1234 5678 9012 3456" required />
+              </div>
+            </div>
+            <div class="form-row two-col">
+              <div class="form-group">
+                <label>Date d'expiration *</label>
+                <input type="text" id="card-expiry" maxlength="5" placeholder="MM/AA" required />
+              </div>
+              <div class="form-group">
+                <label>CVV *</label>
+                <input type="text" id="card-cvv" maxlength="3" placeholder="123" required />
+              </div>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <button class="btn-outline" onclick="orderNextStep(2)"><i class="fa fa-arrow-left"></i> Retour</button>
+            <button class="btn-primary" id="pay-btn" onclick="processPayment()">
+              <i class="fa fa-lock"></i> Payer l'acompte — <span id="pay-amount">0,00 €</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Étape 4 : confirmation -->
+        <div id="order-step-4" class="order-panel hidden">
+          <div class="confirmation-box">
+            <div class="confirm-icon">✅</div>
+            <h3>Commande confirmée !</h3>
+            <p id="confirm-text"></p>
+            <div class="confirm-details" id="confirm-details"></div>
+            <p class="confirm-note">Un email de confirmation a été envoyé à votre adresse. Le solde sera réglé lors du retrait.</p>
+            <button class="btn-primary" onclick="resetOrder()">Passer une nouvelle commande</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🍗</span>
+        <div>
+          <span class="logo-name">PouletPierret</span>
+          <span class="logo-sub">Rôtisserie Artisanale</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#" onclick="switchTab('accueil')">Accueil</a>
+        <a href="#" onclick="switchTab('menu')">Menu</a>
+        <a href="#" onclick="switchTab('emplacements')">Emplacements</a>
+        <a href="#" onclick="switchTab('commander')">Commander</a>
+      </div>
+      <div class="footer-contact">
+        <p><i class="fa fa-phone"></i> 06 12 34 56 78</p>
+        <p><i class="fa fa-envelope"></i> contact@pouletpierret.fr</p>
+        <div class="social-links">
+          <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 PouletPierret – Tous droits réservés | <a href="#">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
